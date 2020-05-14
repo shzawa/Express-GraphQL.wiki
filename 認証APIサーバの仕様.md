@@ -20,3 +20,8 @@ body: _id, hash_id, name, email, password(hashed)
 #### URI: `/api/v1/guarded/[foo]`
 ### [Request]
 headers: uid
+
+## Action: GraphQL
+#### URI: `/api/v1/guarded/graphql`
+### [Request]
+headers: uid, Content-Type(application/graphql)
