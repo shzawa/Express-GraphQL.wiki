@@ -24,5 +24,5 @@ headers: uid
 ## Action: GraphQL
 #### URI: `/api/v1/guarded/graphql`
 ### [Request]
-headers: uid, Content-Type(application/graphql)
+headers: uid, Content-Type(application/graphql)  
 body: GraphQLQuery
